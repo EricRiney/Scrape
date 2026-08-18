@@ -14,5 +14,6 @@ Key ideas:
 Documentation:
 - [docs/architecture.md](docs/architecture.md)
 - [docs/music-comparison-spec.md](docs/music-comparison-spec.md)
+- [docs/data-contract.md](docs/data-contract.md)
 
 This repository currently captures the design and architecture decisions for the product direction and implementation planning.

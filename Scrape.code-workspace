@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "git.enabled": false,
+    "files.exclude": {
+      "**/.git": false
+    }
+  }
+}

@@ -1,0 +1,17 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+sqlalchemy==2.0.31
+psycopg2-binary==2.9.9
+pydantic==2.8.2
+pydantic-settings==2.7.1
+python-multipart==0.0.9
+celery==5.4.0
+redis==5.0.1
+librosa==0.10.2.post1
+essentia==2.1b6.dev20240214
+numpy==2.0.5
+python-dotenv==1.0.1
+
+# dev
+pytest==8.3.2
+httpx==0.27.2
